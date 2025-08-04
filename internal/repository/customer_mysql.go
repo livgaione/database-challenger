@@ -93,7 +93,7 @@ JOIN
 WHERE 
 	c.condition = 1
 GROUP BY 
-	c.id, c.first_name, c.last_name
+	c.id, c.first_name, c.last_name 
 ORDER BY 
 	total_spent DESC
 LIMIT 5
